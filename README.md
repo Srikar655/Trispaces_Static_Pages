@@ -1,4 +1,4 @@
-NovaCasa Interiors - Website & Brochure Content
+Trispaces Interiors - Website & Brochure Content
 About Us
 At NovaCasa Interiors, we believe that every space has a soul waiting to be revealed. 
 Our mission is to design interiors that reflect both style and substance, while keeping affordability in mind. 
@@ -6,7 +6,7 @@ With a strong presence across Hyderabad and Bangalore, NovaCasa has grown into a
 We proudly operate with a skilled workforce of over 300+ employees spread across 30 active units, enabling us to handle projects of any scale. 
 Whether it’s a compact home, a luxury villa, or a commercial workspace, we have the expertise, manpower, and resources to deliver quality interiors at low cost.
 Leadership Team
-NovaCasa’s strength comes from visionary leadership:
+TriSpaces’s strength comes from visionary leadership:
 - CEO Rakesh – The creative mind who drives innovation and sets new design benchmarks.
 - CFO Kavyanjali – The financial strategist ensuring quality remains affordable and cost-effective.
 - COO Shravan Kumar – The operations expert who ensures smooth, timely project execution across all units.
